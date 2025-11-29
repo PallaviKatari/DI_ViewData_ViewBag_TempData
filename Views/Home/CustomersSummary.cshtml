@@ -1,0 +1,22 @@
+﻿@model List<DI_ViewData_ViewBag_TempData.Models.Customer>
+
+<h2>Customer Summary</h2>
+
+<ul>
+    @foreach (var c in Model)
+    {
+        <li>@c.Name - @c.Email</li>
+    }
+</ul>
+<hr>
+<pre>
+Service is registered in DI container (Program.cs)
+
+Controllers receive the service via constructor injection
+
+Strongly-typed views allow looping over the model Customer
+
+You can reuse the same service in multiple controllers
+
+No need for ViewData or ViewBag unless you want dynamic data
+</pre>

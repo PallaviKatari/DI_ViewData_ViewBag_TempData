@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h2>Using ViewData</h2>
+<p>@ViewData["Greeting1"]</p>
+
+<h2>Using ViewBag</h2>
+<p>@ViewBag.Greeting2</p>
+
+<h2>TempData</h2>
+<p>@TempData.Peek("Greeting3")</p>
+
+<a asp-action="About">Go to About Page</a>
+<br />
+<a asp-controller="Home" asp-action="CustomersSummary">View Customer Summary Details</a>
